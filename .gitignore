@@ -1,0 +1,30 @@
+# dependências
+/node_modules
+
+# testes
+/coverage
+/test-results
+/playwright-report
+
+# next.js
+/.next/
+/out/
+/build
+next-env.d.ts
+*.tsbuildinfo
+
+# diversos
+.DS_Store
+*.pem
+npm-debug.log*
+
+# variáveis de ambiente: valores reais só no .env.local (nunca versionado)
+.env*
+!.env.example
+
+# vercel
+.vercel
+
+# supabase local
+supabase/.branches
+supabase/.temp

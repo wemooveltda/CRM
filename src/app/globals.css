@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+/*
+ * Identidade visual WeMoove.
+ * Cores de referência do briefing; ajuste aqui se o manual da marca trouxer
+ * os códigos oficiais. O amarelo é reservado para ações principais e
+ * destaques: não use como cor de fundo de áreas grandes.
+ */
+@theme {
+  --color-brand: #ffd500;
+  --color-brand-strong: #f2c900;
+  --color-ink: #080808;
+  --color-surface: #ffffff;
+  --color-canvas: #f5f5f5;
+  --color-line: #e5e5e5;
+  --color-muted: #666666;
+  --color-danger: #b42318;
+  --color-danger-soft: #fef3f2;
+  --color-success: #067647;
+  --color-success-soft: #ecfdf3;
+
+  --animate-fade-in: fade-in 0.15s ease-out;
+  --animate-slide-in: slide-in 0.2s cubic-bezier(0.32, 0.72, 0, 1);
+
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+  }
+
+  @keyframes slide-in {
+    from {
+      transform: translateX(-100%);
+    }
+  }
+}
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  background: var(--color-surface);
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Foco visível e consistente para navegação por teclado. */
+:focus-visible {
+  outline: 2px solid var(--color-ink);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
